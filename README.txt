@@ -5,12 +5,12 @@ WHAT IS INCLUDED
 - Arabic and English pages in /ar and /en.
 - 10 bilingual educational articles in /articles.
 - Supplied APK at /downloads/pc-keyboard-pro.apk.
-- Shared responsive CSS, small JS file, favicon and social preview.
+- Shared responsive CSS, small JS file, official APK-derived favicon/app icons, PWA manifest and social preview image.
 - sitemap.xml, robots.txt, llms.txt, llms-full.txt and ai-information.html.
 - Static HTML; no backend is required.
 
 BEFORE PUBLISHING — REQUIRED
-1. Replace every instance of https://YOUR-DOMAIN.com with the actual HTTPS domain.
+1. Replace every instance of https://ahmedddgad0-alt.github.io/PC-Keyboard-Pro with the actual HTTPS domain.
    The placeholder is used by canonical URLs, hreflang, sitemap, robots and metadata.
 2. Upload the CONTENTS of this folder to the hosting web root.
 3. Keep /ar, /en, /articles, /assets and /downloads at their current relative paths.
@@ -31,7 +31,7 @@ NETLIFY OR OTHER STATIC HOSTING
 SEARCH ENGINE SETUP
 Google Search Console:
 - Add and verify the real domain.
-- Submit https://YOUR-DOMAIN.com/sitemap.xml after replacing the placeholder.
+- Submit https://ahmedddgad0-alt.github.io/PC-Keyboard-Pro/sitemap.xml after replacing the placeholder.
 - Inspect the homepage and key pages and monitor indexing.
 Documentation: https://developers.google.com/search/docs
 
@@ -81,8 +81,8 @@ SEO / GEO NOTES
 - No indexing or AI citation can be guaranteed.
 
 APK FILE
-- Size: 725,553 bytes (708.5 KiB)
-- SHA-256: 2cd725947ff20246b88fadc670d4c6b96a95e30f2218b9c4a54779a3019e1193
+- Size: 1,082,535 bytes (1057.2 KiB)
+- SHA-256: c7a98ac16c29392e2fbf2e656d57db7aeb3b056dc79ef5b15df538c7ad046d37
 
 Generated: 10 December 2026
 
@@ -109,3 +109,11 @@ SECURITY NOTES
 - The form requires only the message; name, email and subject are optional.
 - Configure Firebase Authorized domains to include your final GitHub Pages hostname.
 - This project is static and uses Firebase's browser SDK via HTTPS; do not open it as file://. Test it on the deployed HTTPS site.
+
+APP IDENTITY UPDATE
+===================
+- Browser-tab favicon, bookmarks, Apple touch icon and PWA icons use the supplied APK artwork.
+- Navigation logo uses the same app artwork across Arabic, English and article pages.
+- Social sharing preview uses a PNG image built from the app artwork.
+- The supplied app-release.apk replaces the previous download file.
+- GitHub Pages base URL and canonical/sitemap URLs are set to the current repository URL.

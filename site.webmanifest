@@ -1,0 +1,27 @@
+{
+  "id": "/PC-Keyboard-Pro/",
+  "name": "PC Keyboard Pro",
+  "short_name": "PC Keyboard Pro",
+  "description": "PC-inspired keyboard tools and shortcuts for Android.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "/PC-Keyboard-Pro/ar/index.html",
+  "scope": "/PC-Keyboard-Pro/",
+  "display": "standalone",
+  "background_color": "#050b19",
+  "theme_color": "#050b19",
+  "icons": [
+    {
+      "src": "/PC-Keyboard-Pro/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/PC-Keyboard-Pro/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
