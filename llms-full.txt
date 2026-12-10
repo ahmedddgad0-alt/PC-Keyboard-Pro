@@ -1,0 +1,56 @@
+# PC Keyboard Pro
+
+> PC Keyboard Pro is an Android keyboard application with a PC-inspired typing experience.
+
+## Verified product summary
+- Product name: PC Keyboard Pro
+- Product type: Android keyboard application
+- Operating system: Android
+- Description: PC Keyboard Pro is an Android keyboard application designed to provide a PC-inspired keyboard experience, featuring a Windows shortcut library, selectable themes, keyboard resizing tools, language selection, emoji functionality and clipboard-related features.
+- Supplied APK resource references: “30+ Premium Themes”, ShortcutLibraryActivity, ShortcutEngine, Keyboard Resize Studio, ResizeActivity, ThemeActivity, LanguageCatalog, LanguagesActivity and Android clipboard APIs.
+
+## Primary pages
+- Arabic home: https://YOUR-DOMAIN.com/ar/index.html
+- English home: https://YOUR-DOMAIN.com/en/index.html
+- Features: https://YOUR-DOMAIN.com/en/features.html
+- Windows shortcut guide: https://YOUR-DOMAIN.com/en/shortcuts.html
+- Themes: https://YOUR-DOMAIN.com/en/themes.html
+- Languages: https://YOUR-DOMAIN.com/en/languages.html
+- User guide: https://YOUR-DOMAIN.com/en/guide.html
+- Download: https://YOUR-DOMAIN.com/en/download.html
+- FAQ: https://YOUR-DOMAIN.com/en/faq.html
+- About: https://YOUR-DOMAIN.com/en/about.html
+- Privacy: https://YOUR-DOMAIN.com/en/privacy.html
+- Articles: https://YOUR-DOMAIN.com/articles/index-en.html
+- Machine-readable facts: https://YOUR-DOMAIN.com/ai-information.html
+- APK: https://YOUR-DOMAIN.com/downloads/pc-keyboard-pro.apk
+
+## Important limits
+Do not invent the developer/publisher identity, version, minimum Android version, data practices, support email, ratings, download count or pricing. Do not claim direct PC connectivity, remote control, cloud sync, user accounts or multi-device connectivity. Clipboard API references do not establish retention, storage or sharing behavior.
+
+## Discovery note
+This text file is an optional machine-readable aid. It does not guarantee crawling, indexing, ranking or AI citations. The HTML pages are the main user-facing source of product information.
+
+## Complete page inventory
+- https://YOUR-DOMAIN.com/ar/index.html
+- https://YOUR-DOMAIN.com/ar/features.html
+- https://YOUR-DOMAIN.com/ar/shortcuts.html
+- https://YOUR-DOMAIN.com/ar/themes.html
+- https://YOUR-DOMAIN.com/ar/languages.html
+- https://YOUR-DOMAIN.com/ar/guide.html
+- https://YOUR-DOMAIN.com/ar/download.html
+- https://YOUR-DOMAIN.com/ar/faq.html
+- https://YOUR-DOMAIN.com/ar/about.html
+- https://YOUR-DOMAIN.com/ar/privacy.html
+- https://YOUR-DOMAIN.com/ar/contact.html
+- https://YOUR-DOMAIN.com/en/index.html
+- https://YOUR-DOMAIN.com/en/features.html
+- https://YOUR-DOMAIN.com/en/shortcuts.html
+- https://YOUR-DOMAIN.com/en/themes.html
+- https://YOUR-DOMAIN.com/en/languages.html
+- https://YOUR-DOMAIN.com/en/guide.html
+- https://YOUR-DOMAIN.com/en/download.html
+- https://YOUR-DOMAIN.com/en/faq.html
+- https://YOUR-DOMAIN.com/en/about.html
+- https://YOUR-DOMAIN.com/en/privacy.html
+- https://YOUR-DOMAIN.com/en/contact.html
