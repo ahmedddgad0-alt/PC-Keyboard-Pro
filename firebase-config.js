@@ -1,6 +1,6 @@
 // ضع بيانات مشروع Firebase هنا من Project settings > Your apps > Web app.
 // هذا الملف عام بطبيعته؛ لا تضع فيه كلمات مرور أو مفاتيح خاصة بالخادم.
-const firebaseConfig = {
+export const firebaseConfig = {
   apiKey: "AIzaSyAvwGvLWZ3jzrTSHyoKa_PQ1aXJOChFl0k",
   authDomain: "kp-web-b4a09.firebaseapp.com",
   projectId: "kp-web-b4a09",
